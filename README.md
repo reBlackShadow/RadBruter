@@ -5,7 +5,7 @@
 <p align="center">Recover <code>.rad</code> texture-light values from compiled <strong>GoldSrc BSP30</strong> maps.</p>
 
 <p align="center">
-  <a href="https://github.com/reBlackShadow/RadBruter/archive/refs/heads/main.zip"><strong>Download for Windows x64</strong></a>
+  <a href="https://github.com/reBlackShadow/RadBruter/releases/latest/download/RadBruter-Windows-x64.zip"><strong>Download for Windows x64</strong></a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;
@@ -14,10 +14,9 @@
 
 ## Quick start
 
-Extract the ZIP and open the extracted folder in PowerShell. Keep the `bin` folder beside `radbruter.exe`.
+Extract the release ZIP and open the folder containing `radbruter.exe` in PowerShell. Keep the `bin` folder beside the executable.
 
 ```powershell
-cd .\build\Release
 .\radbruter.exe "D:\Half-Life\valve\maps\c0a0.bsp"
 ```
 

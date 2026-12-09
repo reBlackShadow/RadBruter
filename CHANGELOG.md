@@ -1,8 +1,8 @@
 # Changelog
 
-## Windows x64 build (2026-11-03)
+## v0.3.0
 
-Changes since v0.2.0.
+Windows x64 build from November 3, 2026. Changes since v0.2.0.
 
 ### Recovery
 
